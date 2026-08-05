@@ -41,6 +41,7 @@
       <a href="#history">Chat history</a>
       <a href="#mcp">MCP server</a>
       <a href="#appearance">Themes &amp; fonts</a>
+      <a href="#sync">Sync between Macs</a>
       <a href="#security">Security &amp; PHI</a>
     </nav>
   </aside>
@@ -294,6 +295,47 @@ brew install --cask pounceapps/tap/pouncesql</code></pre>
         choose separate fonts for the interface and the editor, and set independent
         sizes for the editor, the tree/lists, the results grid, and the UI. Quick
         <b>A−&nbsp;/&nbsp;A+</b> buttons in the tree header adjust the list size on the fly.</p>
+    </section>
+
+    <section id="sync">
+      <h2>Sync between Macs (1Password)</h2>
+      <p>PounceSQL can carry your setup to another Mac through a 1Password vault you
+        choose. It syncs <b>AI provider settings and keys</b>, your <b>theme</b>, and your
+        <b>fonts and sizes</b>. It does <b>not</b> sync databases, connections, hosts, or
+        query history — those stay on the machine you added them on.</p>
+
+      <h3>Setup</h3>
+      <ol>
+        <li>Install the 1Password CLI:
+          <pre><code>brew install 1password-cli</code></pre></li>
+        <li>In the 1Password app, turn on <b>Settings → Developer → Integrate with
+          1Password CLI</b>.</li>
+        <li>In PounceSQL, open <b>Settings → Sync</b> and click <b>Connect</b>. 1Password
+          asks you to authorize the connection once — if you don't see the prompt, check
+          behind other windows.</li>
+        <li>Pick the vault to use (or create one in 1Password first, e.g. a
+          <code>Pounce</code> vault). The choice is remembered on this Mac.</li>
+      </ol>
+
+      <h3>Push &amp; pull</h3>
+      <p><b>Push</b> saves a snapshot of this Mac's AI settings, theme, and fonts into the
+        vault. <b>Pull</b> reads the snapshot and shows a side-by-side list — one row per
+        item, marked <b>add</b>, <b>override</b>, <b>unchanged</b>, or <b>local only</b> —
+        and you tick which rows to apply. <b>Nothing is written locally until you
+        confirm</b>, and pulling never deletes settings you have here.</p>
+      <p>Secrets are <b>masked in the preview</b> (only the last few characters show) and
+        are stored encrypted in 1Password. Each app writes one item, named
+        <b>Pounce — PounceSQL</b>. Turn on <b>Share AI settings</b> to keep AI keys in a
+        single shared <b>Pounce — AI</b> item instead, so PounceSQL, PounceTERM, and
+        PouncePad read the same keys.</p>
+      <p>The panel shows a <b>Last synced</b> line, and reminds you to push or pull when
+        this Mac has fallen behind.</p>
+
+      <h3>Reset sync</h3>
+      <p><b>Reset sync…</b> forgets this Mac's vault choice and the Share-AI toggle —
+        nothing in 1Password is touched. The same dialog optionally deletes this app's
+        item from the vault. It never deletes the vault itself, other apps' items, or the
+        shared <b>Pounce — AI</b> item.</p>
     </section>
 
     <section id="security">
