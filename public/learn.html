@@ -6,12 +6,15 @@
   <title>Learn SQL free — PounceSQL</title>
   <meta name="description" content="Learn SQL hands-on with PounceSQL: free built-in sample databases (Star Wars, Pokémon, World countries, and more) you load with one click, plus how to get free AI with Ollama or Google Gemini." />
   <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="img/pouncesql-256.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="index.html" style="text-decoration:none"><span class="brand"><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span></span></a>
+    <div class="brand-row"><a class="fam-mark" href="https://pounceapps.com" title="PounceApps"><img src="img/pounceapps-mark.png" alt="PounceApps" width="26" height="26" /></a><span class="fam-sep" aria-hidden="true"></span><a class="brand-link" href="index.html"><img src="img/pouncesql-256.png" alt="" width="28" height="28" /><span class="brand"><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span></span></a></div>
     <nav class="nav-links">
       <a href="index.html#features">Features</a>
       <a href="index.html#ai">AI</a>
@@ -45,11 +48,11 @@
     <div class="ldash">
       <aside class="ldash-side">
         <nav class="ldash-nav">
-          <a href="#databases" data-p="databases" class="active"><span>📀</span> Databases</a>
-          <a href="#start" data-p="start"><span>🚀</span> Get started</a>
-          <a href="#ai" data-p="ai"><span>🤖</span> Free AI</a>
-          <a href="#lessons" data-p="lessons"><span>🎓</span> Lessons</a>
-          <a href="#help" data-p="help"><span>💬</span> Get help</a>
+          <a href="#databases" data-p="databases" class="active">Databases</a>
+          <a href="#start" data-p="start">Get started</a>
+          <a href="#ai" data-p="ai">Free AI</a>
+          <a href="#lessons" data-p="lessons">Lessons</a>
+          <a href="#help" data-p="help">Get help</a>
         </nav>
         <div class="ldash-side-cta">
           <a class="btn btn-primary btn-block" href="index.html#download">Get PounceSQL</a>
@@ -69,7 +72,7 @@
           <div class="ldash-cards">
 
             <div class="s-card">
-              <h3>⭐ Star Wars</h3>
+              <h3>Star Wars</h3>
               <p><b>61 planets</b> and <b>87 characters</b>, linked by a foreign key — perfect for learning <b>JOINs</b>.
                 <br><i>"Which characters are from Tatooine?"</i></p>
               <p><a class="s-dl-link" href="https://github.com/pounceapps/sample-databases/raw/main/starwars.db">starwars.db ↓</a></p>
@@ -79,7 +82,7 @@
             </div>
 
             <div class="s-card">
-              <h3>⚡ Pokémon</h3>
+              <h3>Pokémon</h3>
               <p>All <b>800 Pokémon</b> with types and battle stats — great for <b>SELECT</b>, <b>WHERE</b>, <b>ORDER&nbsp;BY</b>,
                 and aggregates. <br><i>"Show the strongest Water types."</i></p>
               <p><a class="s-dl-link" href="https://github.com/pounceapps/sample-databases/raw/main/pokemon.db">pokemon.db ↓</a></p>
@@ -90,7 +93,7 @@
             </div>
 
             <div class="s-card">
-              <h3>🎵 Music store</h3>
+              <h3>Music store</h3>
               <p>A full digital music store — <b>customers, invoices, tracks, albums and artists</b> across <b>11 tables</b>.
                 Great for complex <b>joins</b> and <b>subqueries</b>. Loaded by default. <br><i>"Which artist earned the most revenue?"</i></p>
               <p><a class="s-dl-link" href="https://github.com/pounceapps/sample-databases/raw/main/chinook.db">chinook.db ↓</a></p>
@@ -99,7 +102,7 @@
             </div>
 
             <div class="s-card">
-              <h3>🌍 World countries</h3>
+              <h3>World countries</h3>
               <p>All <b>250 countries</b> with <b>population, GDP, area, capital, region</b> and languages — the perfect
                 playground for <b>GROUP&nbsp;BY</b> and aggregates. <br><i>"Rank continents by total population."</i></p>
               <p><a class="s-dl-link" href="https://github.com/pounceapps/sample-databases/raw/main/countries.db">countries.db ↓</a></p>
@@ -108,7 +111,7 @@
             </div>
 
             <div class="s-card">
-              <h3>🏅 Olympic medals</h3>
+              <h3>Olympic medals</h3>
               <p>Medal counts by <b>country, sport, year and type</b> from <b>1896–2016</b>, plus a country lookup table.
                 Superb for <b>joins</b> and <b>trend charts</b>. <br><i>"Chart USA golds by year."</i></p>
               <p><a class="s-dl-link" href="https://github.com/pounceapps/sample-databases/raw/main/olympics.db">olympics.db ↓</a>
@@ -118,7 +121,7 @@
             </div>
 
             <div class="s-card">
-              <h3>🦸 Marvel &amp; DC</h3>
+              <h3>Marvel &amp; DC</h3>
               <p><b>23,000+ comic characters</b> with alignment, appearances and first appearance — compare
                 <b>Marvel vs DC</b> with <b>GROUP&nbsp;BY</b> and filters. <br><i>"Who has the most appearances?"</i></p>
               <p><a class="s-dl-link" href="https://github.com/pounceapps/sample-databases/raw/main/comics.db">comics.db ↓</a></p>
@@ -157,7 +160,7 @@
           </div>
           <div class="ldash-ai">
             <div class="ldash-ai-col">
-              <h3>🟢 Google Gemini <span>free tier</span></h3>
+              <h3>Google Gemini <span>free tier</span></h3>
               <ol class="s-steps">
                 <li>Go to <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> and sign in.</li>
                 <li>Click <b>Create API key</b> and copy it.</li>
@@ -166,7 +169,7 @@
               </ol>
             </div>
             <div class="ldash-ai-col">
-              <h3>🔒 Ollama <span>100% local</span></h3>
+              <h3>Ollama <span>100% local</span></h3>
               <ol class="s-steps">
                 <li>Install <a href="https://ollama.com/download" target="_blank" rel="noopener">Ollama</a> (or <code>brew install ollama</code>).</li>
                 <li>Pull a coding-tuned model: <code>ollama pull qwen2.5-coder</code></li>
@@ -249,35 +252,27 @@ WHERE planet.name = 'Tatooine';</pre>
           </div>
           <div class="ldash-help-grid">
             <a class="ldash-help" href="docs.html">
-              <span class="lh-ico">📘</span>
               <span class="lh-t"><b>Full documentation</b><span>Connecting, querying, AI, MCP — the complete guide.</span></span>
             </a>
             <a class="ldash-help" href="#start" data-jump="start">
-              <span class="lh-ico">🚀</span>
               <span class="lh-t"><b>Getting started</b><span>Load your first database and run a query.</span></span>
             </a>
             <a class="ldash-help" href="#lessons" data-jump="lessons">
-              <span class="lh-ico">🎓</span>
               <span class="lh-t"><b>Hands-on lessons</b><span>First query → joins → AI → charts, step by step.</span></span>
             </a>
             <a class="ldash-help" href="#ai" data-jump="ai">
-              <span class="lh-ico">🤖</span>
               <span class="lh-t"><b>Turn on AI for free</b><span>Google Gemini or a local Ollama model.</span></span>
             </a>
             <a class="ldash-help" href="azure-help.html?build=brew">
-              <span class="lh-ico">☁️</span>
               <span class="lh-t"><b>Azure sign-in help</b><span>Connect Azure SQL with your <code>az login</code> session.</span></span>
             </a>
             <a class="ldash-help" href="https://github.com/orgs/pounceapps/discussions" target="_blank" rel="noopener">
-              <span class="lh-ico">💬</span>
               <span class="lh-t"><b>Ask the community</b><span>Questions, ideas, and dataset requests in Discussions.</span></span>
             </a>
             <a class="ldash-help" href="https://github.com/pounceapps/sample-databases" target="_blank" rel="noopener">
-              <span class="lh-ico">📦</span>
               <span class="lh-t"><b>Sample-databases repo</b><span>Raw files, schemas, credits and example queries.</span></span>
             </a>
             <a class="ldash-help" href="whatsnew.html">
-              <span class="lh-ico">✨</span>
               <span class="lh-t"><b>What's new</b><span>Latest features and how to update.</span></span>
             </a>
           </div>
@@ -320,10 +315,12 @@ WHERE planet.name = 'Tatooine';</pre>
   })();
 </script>
 
-<footer class="foot">
-  <div class="wrap foot-inner">
-    <span><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span> — a native macOS SQL client.</span>
-    <span><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="https://github.com/orgs/pounceapps/discussions">Help</a></span>
+<footer class="foot fam-foot">
+  <div class="wrap">
+    <p><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span> is a Mac app from <a href="https://pounceapps.com">PounceApps</a>. · <a href="https://pounceapps.com/#store">All apps</a> · <a href="https://github.com/orgs/pounceapps/discussions">Help &amp; Discussions</a> · <a href="https://github.com/pounceapps">GitHub</a></p>
+    <p>The book: <a href="https://aifromthepartsup.com">AI, from the Parts Up</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+    <p>Made by Steven S. Sparks with Claude Code. Not affiliated with Apple, Anthropic or OpenAI.</p>
+    <p class="fam-tag">Native, local, yours.</p>
   </div>
 </footer>
 

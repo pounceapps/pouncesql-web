@@ -6,6 +6,9 @@
   <title>Connecting to Azure SQL — PounceSQL</title>
   <meta name="description" content="Step-by-step help for connecting PounceSQL to Azure SQL: sign-in, choosing your directory, the server firewall, and fixing the common Microsoft Entra errors." />
   <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="img/pouncesql-256.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <style>
     .ah-steps { counter-reset: s; list-style: none; padding: 0; margin: 0 0 8px; }
     .ah-steps > li { position: relative; padding: 4px 0 12px 40px; }
@@ -28,7 +31,7 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="index.html" style="text-decoration:none"><span class="brand"><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span></span></a>
+    <div class="brand-row"><a class="fam-mark" href="https://pounceapps.com" title="PounceApps"><img src="img/pounceapps-mark.png" alt="PounceApps" width="26" height="26" /></a><span class="fam-sep" aria-hidden="true"></span><a class="brand-link" href="index.html"><img src="img/pouncesql-256.png" alt="" width="28" height="28" /><span class="brand"><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span></span></a></div>
     <nav class="nav-links">
       <a href="index.html#features">Features</a>
       <a href="docs.html">Docs</a>
@@ -82,7 +85,7 @@
   </div>
 
   <div class="feat" style="margin-bottom:22px">
-    <h3>🔥 "Client with IP address … is not allowed to access the server"</h3>
+    <h3>"Client with IP address … is not allowed to access the server"</h3>
     <p>This is the big one, and it means sign-in <b>worked</b> — the server's firewall is just blocking your network.
       Azure SQL only accepts connections from IP addresses you've allowed. To fix it:</p>
     <ol class="ah-steps">
@@ -145,10 +148,14 @@
 
 </div></section>
 
-<footer class="foot"><div class="wrap">
-  <p>PounceSQL is a native macOS SQL client. <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> ·
-    <a href="https://github.com/orgs/pounceapps/discussions">Help</a></p>
-</div></footer>
+<footer class="foot fam-foot">
+  <div class="wrap">
+    <p><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span> is a Mac app from <a href="https://pounceapps.com">PounceApps</a>. · <a href="https://pounceapps.com/#store">All apps</a> · <a href="https://github.com/orgs/pounceapps/discussions">Help &amp; Discussions</a> · <a href="https://github.com/pounceapps">GitHub</a></p>
+    <p>The book: <a href="https://aifromthepartsup.com">AI, from the Parts Up</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+    <p>Made by Steven S. Sparks with Claude Code. Not affiliated with Apple, Anthropic or OpenAI.</p>
+    <p class="fam-tag">Native, local, yours.</p>
+  </div>
+</footer>
 
 <script>
   if (new URLSearchParams(location.search).get('build') === 'brew') {
