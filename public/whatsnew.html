@@ -6,12 +6,15 @@
   <title>What's New — PounceSQL</title>
   <meta name="description" content="PounceSQL release notes and changelog — what's new in each version of the free native macOS SQL client for Azure SQL, SQL Server, PostgreSQL and SQLite." />
   <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="img/pouncesql-256.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="index.html" style="text-decoration:none"><span class="brand"><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span></span></a>
+    <div class="brand-row"><a class="fam-mark" href="https://pounceapps.com" title="PounceApps"><img src="img/pounceapps-mark.png" alt="PounceApps" width="26" height="26" /></a><span class="fam-sep" aria-hidden="true"></span><a class="brand-link" href="index.html"><img src="img/pouncesql-256.png" alt="" width="28" height="28" /><span class="brand"><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span></span></a></div>
     <nav class="nav-links">
       <a href="index.html#features">Features</a>
       <a href="index.html#ai">AI</a>
@@ -29,15 +32,16 @@
     <div class="wn-head">
       <div class="s-eyebrow">Release notes</div>
       <h1 class="s-h1">What's New in PounceSQL</h1>
-      <p class="s-sub">Every release, newest first. PounceSQL updates through Homebrew — <code>brew upgrade --cask pouncesql</code> keeps you current.</p>
+      <p class="s-sub">Every release, newest first. PounceSQL updates through Homebrew: <code>brew upgrade --cask pouncesql</code> keeps you current.</p>
     </div>
 
     <div class="wn-install">
       <div>
         <b>Install or update</b>
-        <p>Homebrew (recommended — stays current):</p>
+        <p>Homebrew (recommended, stays current):</p>
+        <p>Or download a notarized .dmg from the <a href="https://github.com/pounceapps/downloads/releases">releases page</a>.</p>
       </div>
-      <code>brew trust pounceapps/tap<br>brew install --cask pounceapps/tap/pouncesql</code>
+      <code>brew tap pounceapps/tap<br>brew trust pounceapps/tap<br>brew install --cask pouncesql</code>
     </div>
 
     <figure class="s-shot" style="margin-bottom:34px">
@@ -126,10 +130,12 @@
   </div>
 </section>
 
-<footer class="foot">
-  <div class="wrap foot-inner">
-    <span><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span> — a native macOS SQL client.</span>
-    <span><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="https://github.com/orgs/pounceapps/discussions">Help</a></span>
+<footer class="foot fam-foot">
+  <div class="wrap">
+    <p><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span> is a Mac app from <a href="https://pounceapps.com">PounceApps</a>. · <a href="https://pounceapps.com/#store">All apps</a> · <a href="https://github.com/orgs/pounceapps/discussions">Help &amp; Discussions</a> · <a href="https://github.com/pounceapps">GitHub</a></p>
+    <p>The book: <a href="https://aifromthepartsup.com">AI, from the Parts Up</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+    <p>Made by Steven S. Sparks with Claude Code. Not affiliated with Apple, Anthropic or OpenAI.</p>
+    <p class="fam-tag">Native, local, yours.</p>
   </div>
 </footer>
 

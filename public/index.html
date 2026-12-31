@@ -3,15 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>PounceSQL — the AI-native SQL client for macOS</title>
-  <meta name="description" content="A fast, native macOS SQL client for Azure SQL, SQL Server, PostgreSQL & SQLite — with an AI assistant that writes the query, charts the results, and diagrams your schema. Bring your own model, or a built-in MCP server so Claude Code can drive it." />
+  <title>PounceSQL: the free Mac SQL client for Azure SQL, SQL Server, Postgres and SQLite</title>
+  <meta name="description" content="The free Mac SQL client for Azure SQL, SQL Server, Postgres and SQLite. Ask in plain English: it writes the SQL, runs it read-only and charts the answer, and shows every query so you can check it. Bring your own model, or let Claude Code drive it over the built-in MCP server." />
   <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="256x256" href="img/pouncesql-256.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="#top" style="text-decoration:none"><span class="brand"><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span></span></a>
+    <div class="brand-row"><a class="fam-mark" href="https://pounceapps.com" title="PounceApps"><img src="img/pounceapps-mark.png" alt="PounceApps" width="26" height="26" /></a><span class="fam-sep" aria-hidden="true"></span><a class="brand-link" href="#top"><img src="img/pouncesql-256.png" alt="" width="28" height="28" /><span class="brand"><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span></span></a></div>
     <nav class="nav-links">
       <a href="#features">Features</a>
       <a href="#ai">AI</a>
@@ -28,18 +31,18 @@
 <section id="top" class="s-hero">
   <div class="wrap">
     <div class="s-hero-copy">
+      <img class="s-hero-icon" src="img/pouncesql-256.png" alt="PounceSQL icon" width="112" height="112" />
       <div class="s-eyebrow"><span class="s-free">FREE</span> · Native macOS · Azure SQL · SQL Server · PostgreSQL · SQLite</div>
-      <h1>The free, native Mac SQL client that <span class="accent">pounces</span> on your data.</h1>
-      <p class="s-lede">One fast, native app for <b>all four databases you actually use</b> — Azure SQL, SQL Server,
-        PostgreSQL and SQLite — and it's <b>free</b>. Its AI assistant writes the query, charts the results, and
-        explains them in plain English.</p>
+      <h1>The free Mac SQL client for Azure SQL, SQL Server, Postgres and SQLite.</h1>
+      <p class="s-lede">Ask in plain English. It writes the SQL, runs it read-only and charts the answer, and shows
+        every query so you can check it.</p>
       <div class="s-cta">
         <a class="btn btn-primary" href="#download">Download free for macOS</a>
         <a class="btn btn-ghost" href="#ai">See it in action</a>
       </div>
-      <div class="brew"><code>brew trust pounceapps/tap<br>brew install --cask pounceapps/tap/pouncesql</code></div>
-      <p class="s-note">Homebrew 6.0+ asks you to trust a third-party tap once — <code>brew trust</code> does that. Then start the AI with <b>free Google AI</b>, a local model, or a few dollars of OpenAI/Anthropic credits.
-        Ships with a demo database — open it and start querying, no server or login.</p>
+      <div class="brew"><code>brew tap pounceapps/tap<br>brew trust pounceapps/tap<br>brew install --cask pouncesql</code></div>
+      <p class="s-note">Or <a href="#download">download a notarized .dmg</a>. Homebrew 6.0+ asks you to trust a third-party tap once: <code>brew trust</code> does that. Then start the AI with <b>free Google AI</b>, a local model, or a few dollars of OpenAI/Anthropic credits.
+        Ships with a demo database: open it and start querying, no server or login.</p>
     </div>
     <figure class="s-shot s-hero-shot">
       <img src="screenshots/sql-kpi.png" alt="PounceSQL: the schema tree and typed columns on the left, an AI-generated SQL query and results in the middle, and the AI assistant returning live KPIs on the right" />
@@ -73,7 +76,7 @@
         <h3>Learning SQL?</h3>
         <p>Describe what you want and watch the AI build the query — then read it, tweak it, run it. Or write your own
           and ask <i>"explain this."</i> A patient tutor working on real data.</p>
-        <p><a class="s-dl-link" href="learn.html">Free databases &amp; lessons →</a></p>
+        <p><a class="s-dl-link" href="learn.html">Free databases and lessons →</a></p>
       </div>
       <div class="s-card">
         <h3>On any budget</h3>
@@ -84,8 +87,7 @@
       <div class="s-card">
         <h3>Your whole toolkit</h3>
         <p>Pair it with <b>PouncePad</b> and <b>Claude Code</b>. Claude drives PounceSQL over the built-in MCP
-          server — querying, diagramming, dropping results into PouncePad — while you watch it happen. One workflow,
-          genuinely powerful.</p>
+          server, querying, diagramming and dropping results into PouncePad, while you watch it happen.</p>
       </div>
     </div>
   </div>
@@ -194,8 +196,8 @@
         from a dropdown in the chat header. Each provider remembers its own endpoint, model and key.</p>
     </div>
     <div class="s-cards s-cards-3">
-      <div class="s-card"><h3>OpenAI &amp; Anthropic &amp; Google</h3><p>Direct API key with native tool-calling — GPT, Claude and Gemini can inspect your schema and run read-only queries. Pick any model from the header.</p></div>
-      <div class="s-card s-card-hl"><h3>Ollama — local &amp; LAN <span class="s-tag">private</span></h3><p>Point at <code>http://host:11434</code> (localhost, LAN or Tailscale). Your data never leaves your machine — ideal for sensitive work. Load the model list from the server.</p></div>
+      <div class="s-card"><h3>OpenAI, Anthropic and Google</h3><p>Direct API key with native tool-calling — GPT, Claude and Gemini can inspect your schema and run read-only queries. Pick any model from the header.</p></div>
+      <div class="s-card s-card-hl"><h3>Ollama, local and LAN <span class="s-tag">private</span></h3><p>Point at <code>http://host:11434</code> (localhost, LAN or Tailscale). Your data never leaves your machine — ideal for sensitive work. Load the model list from the server.</p></div>
       <div class="s-card"><h3>Enterprise AI gateway <span class="s-tag">BYO</span></h3><p>OAuth2 gateways with discovery. Routes each model by its native format, shows <b>cost per model</b>, and a <b>PHI-cleared</b> badge — with per-message token counts and session spend.</p></div>
     </div>
 
@@ -239,12 +241,12 @@
 <section id="download" class="s-section s-alt">
   <div class="wrap s-download">
     <h2 class="s-h2">Download PounceSQL</h2>
-    <p class="s-sub">Free, native, and notarized for macOS 13+ (Apple Silicon).</p>
+    <p class="s-sub">Free and native, signed and notarized by Apple, for macOS 13+ (Apple Silicon).</p>
     <div class="s-dl-cards">
       <div class="s-card">
         <h3>Homebrew</h3>
-        <div class="brew"><code>brew trust pounceapps/tap<br>brew install --cask pounceapps/tap/pouncesql</code></div>
-        <p>Recommended — stays current with <code>brew upgrade</code>. Homebrew 6.0+ needs the one-time <code>brew trust</code> for third-party taps.</p>
+        <div class="brew"><code>brew tap pounceapps/tap<br>brew trust pounceapps/tap<br>brew install --cask pouncesql</code></div>
+        <p>Recommended, stays current with <code>brew upgrade</code>. Homebrew 6.0+ needs the one-time <code>brew trust</code> for third-party taps.</p>
       </div>
       <div class="s-card">
         <h3>Direct download</h3>
@@ -258,10 +260,12 @@
   </div>
 </section>
 
-<footer class="foot">
-  <div class="wrap foot-inner">
-    <span><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span> — a native macOS SQL client.</span>
-    <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="https://github.com/orgs/pounceapps/discussions">Help &amp; Discussions</a> · <a href="https://github.com/pounceapps/pouncesql">GitHub</a></span>
+<footer class="foot fam-foot">
+  <div class="wrap">
+    <p><span class="brand-pounce">Pounce</span><span class="brand-sql">SQL</span> is a Mac app from <a href="https://pounceapps.com">PounceApps</a>. · <a href="https://pounceapps.com/#store">All apps</a> · <a href="https://github.com/orgs/pounceapps/discussions">Help &amp; Discussions</a> · <a href="https://github.com/pounceapps">GitHub</a></p>
+    <p>The book: <a href="https://aifromthepartsup.com">AI, from the Parts Up</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+    <p>Made by Steven S. Sparks with Claude Code. Not affiliated with Apple, Anthropic or OpenAI.</p>
+    <p class="fam-tag">Native, local, yours.</p>
   </div>
 </footer>
 
