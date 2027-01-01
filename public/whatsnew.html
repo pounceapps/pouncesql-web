@@ -32,7 +32,7 @@
     <div class="wn-head">
       <div class="s-eyebrow">Release notes</div>
       <h1 class="s-h1">What's New in PounceSQL</h1>
-      <p class="s-sub">Every release, newest first. PounceSQL updates through Homebrew: <code>brew upgrade --cask pouncesql</code> keeps you current.</p>
+      <p class="s-sub">Every release, newest first. PounceSQL updates through Homebrew: <code>brew update && brew upgrade --cask pouncesql</code> keeps you current.</p>
     </div>
 
     <div class="wn-install">
@@ -52,7 +52,14 @@
     <ol class="wn-releases">
 
       <li class="wn-rel wn-latest">
-        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.3</span><span class="wn-rel-date">2027-01-01</span><span class="wn-rel-tag">Latest</span></div>
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.4</span><span class="wn-rel-date">2027-01-01</span><span class="wn-rel-tag">Latest</span></div>
+        <ul class="wn-rel-notes">
+          <li><b>The update command just works.</b> It now runs <code>brew update</code> first, so a copied upgrade command finds the new version.</li>
+        </ul>
+      </li>
+
+      <li class="wn-rel">
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.3</span><span class="wn-rel-date">2027-01-01</span></div>
         <ul class="wn-rel-notes">
           <li><b>Apple Intelligence can chart.</b> Ask for a chart or graph and PounceSQL draws it from the rows its query returned.</li>
           <li><b>Each AI model gets a chat that fits it.</b> Apple's on-device model and Ollama get a compact one; Claude and Gemini remember much more of a long chat.</li>
