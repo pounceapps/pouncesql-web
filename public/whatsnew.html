@@ -52,7 +52,23 @@
     <ol class="wn-releases">
 
       <li class="wn-rel wn-latest">
-        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.1</span><span class="wn-rel-date">2027-01-01</span><span class="wn-rel-tag">Latest</span></div>
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.3</span><span class="wn-rel-date">2027-01-01</span><span class="wn-rel-tag">Latest</span></div>
+        <ul class="wn-rel-notes">
+          <li><b>A calmer "Thinking…".</b> The AI chat now shows the PounceSQL icon while it works, in place of the crouching cat.</li>
+          <li><b>Apple Intelligence copes better with SQL Server and Postgres.</b> Table and column names with spaces or schemas are handed to it ready to type, quotes included.</li>
+        </ul>
+      </li>
+
+      <li class="wn-rel">
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.2</span><span class="wn-rel-date">2027-01-01</span></div>
+        <ul class="wn-rel-notes">
+          <li><b>Apple Intelligence.</b> On a Mac that has it, PounceSQL can answer questions about your data with Apple's on-device model: free, private, no key or account. Pick it in <b>Settings → AI Provider</b>, or click <b>Use Apple Intelligence</b> when AI isn't set up yet.</li>
+          <li><b>Made for a small model.</b> PounceSQL gives Apple's model your tables and columns up front, and if it answers with a query it didn't run, PounceSQL runs it and has it answer from the real rows. For long or tricky questions, a bigger model (Claude, GPT, Gemini) is still better.</li>
+        </ul>
+      </li>
+
+      <li class="wn-rel">
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.1</span><span class="wn-rel-date">2027-01-01</span></div>
         <ul class="wn-rel-notes">
           <li><b>Claude keeps working when Anthropic retires a model.</b> PounceSQL loads your account's models by itself, and if a saved model is ever retired it switches to the newest one of the same kind and remembers it. This fixes the "model: claude-sonnet-4-5" not found error.</li>
           <li><b>Simpler AI setup.</b> Models load on their own, the standard endpoint URL is tucked under Advanced, and the Anthropic model list fills in again.</li>

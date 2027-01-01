@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>PounceSQL — Documentation</title>
-<meta name="description" content="PounceSQL documentation: install, connect to Azure SQL / SQL Server / PostgreSQL / SQLite, AI assistant with OpenAI/Anthropic/Ollama/gateway providers, diagrams & charts, MCP server, security & PHI." />
+<meta name="description" content="PounceSQL documentation: install, connect to Azure SQL / SQL Server / PostgreSQL / SQLite, AI assistant with Apple Intelligence, Anthropic (ant sign-in or key), OpenAI, Gemini, Ollama and gateway providers, diagrams & charts, MCP server, security & PHI." />
 <link rel="stylesheet" href="style.css" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="256x256" href="img/pouncesql-256.png" />
@@ -67,7 +67,7 @@ brew install --cask pouncesql</code></pre>
         <a href="https://github.com/pounceapps/downloads/releases/latest">releases page</a>,
         open it, and drag PounceSQL into Applications. The app is Developer-ID
         signed and notarized, so it opens without a Gatekeeper prompt.</p>
-      <p>Requirements: macOS 13+ (Apple Silicon).</p>
+      <p>Requirements: macOS 13+ (Apple Silicon). Apple Intelligence needs macOS 26+ with it turned on in System Settings.</p>
     </section>
 
     <section id="first-run">
@@ -220,9 +220,23 @@ brew install --cask pouncesql</code></pre>
           and lists every <code>ant</code> sign-in on your Mac; choose <b>API key only</b>
           to use a key instead. PounceSQL only reads ant's sign-in and never stores it.
           (Download build; the App Store build uses a key.)</li>
+        <li><b>Apple Intelligence (on this Mac)</b> — on a Mac with Apple Intelligence turned
+          on (macOS 26 or later, Apple silicon), it appears in the list with a ✓ and needs no
+          key or account. Questions are answered by Apple's on-device model, so nothing leaves
+          the Mac. If AI isn't set up yet, the chat offers <b>Use Apple Intelligence</b> in one
+          click. The model is small (about 8,000 tokens of memory), so PounceSQL hands it your
+          tables and columns up front, gives it only the three core tools (list tables,
+          describe a table, run a read-only query), and if it answers with SQL it didn't run,
+          runs that SQL and has it answer from the real rows. It's good at counts, totals,
+          filters and lookups; for joins across many tables or long explanations, pick Claude,
+          GPT or Gemini from the chat header. (Download build.)</li>
         <li><b>Ollama (local / LAN)</b> — see below.</li>
         <li><b>AI API gateway</b> — see below.</li>
       </ul>
+      <p><b>Which one is used?</b> Whatever you picked last in the chat header or Settings.
+        On a fresh install PounceSQL uses what the Mac already has: your <code>ant</code>
+        sign-in for Claude, or Apple Intelligence, and otherwise asks for one key.</p>
+      <p><img src="screenshots/sql-ai-setup.png" alt="Settings → AI Provider with Claude signed in through ant and Apple Intelligence ready" style="max-width:100%;border-radius:10px;margin-top:8px"></p>
     </section>
 
     <section id="ollama">
