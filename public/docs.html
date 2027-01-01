@@ -210,8 +210,9 @@ brew install --cask pouncesql</code></pre>
         Endpoint URLs are shown (and editable) with sensible defaults.</p>
       <ul>
         <li><b>OpenAI</b>, <b>Anthropic</b> and <b>Google (Gemini)</b> — paste an API key
-          (Settings links to where to get one), with native tool-calling. Pick from a
-          model dropdown or type any model id.</li>
+          (Settings links to where to get one), with native tool-calling. Your account's
+          models load by themselves; pick one or type any model id. If a saved Claude model
+          is retired, PounceSQL switches to the newest one of the same kind.</li>
         <li><b>Anthropic with your Claude Console sign-in</b> — if you use Anthropic's
           <code>ant</code> CLI, run <code>ant auth login</code> once in Terminal
           (install it with <code>brew install anthropics/tap/ant</code>) and PounceSQL uses

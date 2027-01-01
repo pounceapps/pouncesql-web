@@ -52,7 +52,15 @@
     <ol class="wn-releases">
 
       <li class="wn-rel wn-latest">
-        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.0</span><span class="wn-rel-date">2026-12-31</span><span class="wn-rel-tag">Latest</span></div>
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.1</span><span class="wn-rel-date">2027-01-01</span><span class="wn-rel-tag">Latest</span></div>
+        <ul class="wn-rel-notes">
+          <li><b>Claude keeps working when Anthropic retires a model.</b> PounceSQL loads your account's models by itself, and if a saved model is ever retired it switches to the newest one of the same kind and remembers it. This fixes the "model: claude-sonnet-4-5" not found error.</li>
+          <li><b>Simpler AI setup.</b> Models load on their own, the standard endpoint URL is tucked under Advanced, and the Anthropic model list fills in again.</li>
+        </ul>
+      </li>
+
+      <li class="wn-rel">
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.0</span><span class="wn-rel-date">2026-12-31</span></div>
         <ul class="wn-rel-notes">
           <li><b>Claude just works if you use Anthropic's <code>ant</code> CLI.</b> Once you've run <code>ant auth login</code>, PounceSQL uses that sign-in with no key, and Settings shows which account. Pasting an API key is still right there, and you can pick either one. Settings lists every <code>ant</code> sign-in on your Mac, including named profiles.</li>
           <li><b>Writes off means off, in the editor too.</b> The writes switch in <b>Settings → Tools</b> now also covers the editor's Run button: with writes off, only plain reads run.</li>
