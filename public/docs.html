@@ -209,14 +209,19 @@ brew install --cask pouncesql</code></pre>
         own <b>endpoint, model and key</b>, so you can swap freely and everything is kept.
         Endpoint URLs are shown (and editable) with sensible defaults.</p>
       <ul>
-        <li><b>OpenAI</b> and <b>Anthropic</b> — direct API key, with native tool-calling
-          for both. Pick from a model dropdown (Claude Sonnet/Haiku/Opus, GPT-4o, …) or
-          type any model id.</li>
+        <li><b>OpenAI</b>, <b>Anthropic</b> and <b>Google (Gemini)</b> — paste an API key
+          (Settings links to where to get one), with native tool-calling. Pick from a
+          model dropdown or type any model id.</li>
+        <li><b>Anthropic with your Claude Console sign-in</b> — if you use Anthropic's
+          <code>ant</code> CLI, run <code>ant auth login</code> once in Terminal
+          (install it with <code>brew install anthropics/tap/ant</code>) and PounceSQL uses
+          that sign-in automatically, with no key. Settings shows which account it's using
+          and lists every <code>ant</code> sign-in on your Mac; choose <b>API key only</b>
+          to use a key instead. PounceSQL only reads ant's sign-in and never stores it.
+          (Download build; the App Store build uses a key.)</li>
         <li><b>Ollama (local / LAN)</b> — see below.</li>
         <li><b>AI API gateway</b> — see below.</li>
       </ul>
-      <p>Google (Gemini) is intentionally not offered — its tool-calling is unreliable for
-        the agentic schema/query workflow PounceSQL uses.</p>
     </section>
 
     <section id="ollama">
@@ -349,11 +354,12 @@ brew install --cask pouncesql</code></pre>
           gateway credentials — are stored only in an encrypted local settings file
           (AES-256-GCM); the key lives in your login keychain. They're never displayed in
           the UI (fields show a “saved” marker) and never sent anywhere but the provider.</li>
-        <li>The AI assistant and MCP server are <b>read-only by default</b> — writes
-          (INSERT/UPDATE/DELETE/DDL) require explicitly enabling them in
-          <b>Settings → Tools</b>.</li>
-        <li>Azure SQL uses your <code>az login</code> session; Kerberos uses a ticket —
-          neither stores a password.</li>
+        <li>PounceSQL is <b>read-only by default</b>: the editor's Run button, the AI
+          assistant and the MCP server only run plain reads until you turn on writes
+          (INSERT/UPDATE/DELETE/DDL) in <b>Settings → Tools</b>.</li>
+        <li>Azure SQL uses your <code>az login</code> session, Claude can use your
+          <code>ant auth login</code> sign-in, and Kerberos uses a ticket — none of them
+          stores a password or key.</li>
         <li><b>PHI</b>: for gateway models, a <b>PHI OK / NO PHI</b> pill reflects the
           selected model's clearance from discovery. For maximum control, run a
           <b>local Ollama model</b> so data never leaves your machine.</li>

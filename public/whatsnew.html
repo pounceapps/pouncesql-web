@@ -52,7 +52,18 @@
     <ol class="wn-releases">
 
       <li class="wn-rel wn-latest">
-        <div class="wn-rel-head"><span class="wn-rel-ver">v0.3.118</span><span class="wn-rel-date">2026-08-05</span><span class="wn-rel-tag">Latest</span></div>
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.4.0</span><span class="wn-rel-date">2026-12-31</span><span class="wn-rel-tag">Latest</span></div>
+        <ul class="wn-rel-notes">
+          <li><b>Claude just works if you use Anthropic's <code>ant</code> CLI.</b> Once you've run <code>ant auth login</code>, PounceSQL uses that sign-in with no key, and Settings shows which account. Pasting an API key is still right there, and you can pick either one. Settings lists every <code>ant</code> sign-in on your Mac, including named profiles.</li>
+          <li><b>Writes off means off, in the editor too.</b> The writes switch in <b>Settings → Tools</b> now also covers the editor's Run button: with writes off, only plain reads run.</li>
+          <li><b>A full safety and correctness pass on every database.</b> Passwords with <code>; { }</code> or quotes connect, odd database names work, and results keep big numbers, GUIDs, binary and time zones exactly. Very large results are capped instead of freezing the window. Tested live against SQL Server, PostgreSQL and Azure SQL.</li>
+          <li><b>Steadier AI.</b> Each provider keeps its own key, Gemini's key stays out of URLs, the Test button checks the endpoint you set, and you get a clear message when a model stops without an answer.</li>
+          <li><b>Safer secrets.</b> Saved passwords and keys survive a keychain hiccup, 1Password saves no longer put secrets on a command line, and the MCP server answers only programs on your Mac, not web pages.</li>
+        </ul>
+      </li>
+
+      <li class="wn-rel">
+        <div class="wn-rel-head"><span class="wn-rel-ver">v0.3.118</span><span class="wn-rel-date">2026-08-05</span></div>
         <ul class="wn-rel-notes">
           <li><b>Sync your setup through 1Password.</b> Push this Mac's AI keys, theme, and fonts into a vault you choose, then pull them onto another Mac — you pick exactly which items to apply, secrets stay encrypted in 1Password, and nothing changes locally until you confirm. <b>Settings → Sync</b>, with a “Last synced” line and a reminder when a machine falls behind.</li>
           <li><b>Settings that just apply.</b> Toggles, themes, fonts, and editor preferences save the moment you change them, and the footer is a single <b>Done</b> button; AI Provider and API Gateway credentials keep their own explicit <b>Save</b> buttons so a half-typed key never sticks.</li>
